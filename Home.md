@@ -4,3 +4,4 @@ Voici la table des matières :
 
 1. [TP03 - Sécurisation des VPS](https://github.com/Zwarmex/admin-II/wiki/TP03-%E2%80%90-S%C3%A9curisation-des-VPS)
 2. [TP04 - DNS public](https://github.com/Zwarmex/admin-II/wiki/TP04-%E2%80%90-DNS-public)
+3. [TP05 - Configuration du service web public](https://github.com/Zwarmex/admin-II/wiki/TP05-%E2%80%90-Configuration-du-service-web-public)
