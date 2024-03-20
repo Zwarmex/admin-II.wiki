@@ -6,3 +6,17 @@
 3. comprendre l’utilisation d’un parefeu iptables
 4. mettre en place le système de prévention d’intrusion Fail2Ban
 5. définir un fichier docker-compose décrivant une infrastructure de containers et ses paramètres.
+
+
+## Voici un récapitulatif des étapes à réaliser dans ce tutoriel, avec quelques remarques complémentaires :
+
+* Mettre à jour le système d’exploitation
+* Modifier le port d’écoute SSH par défaut. Cela vous amènera à modifier la configuration du serveur SSH : vous verrez que cela est similaire à ce que vous avez fait au premier semestre dans les TPs Admin I.
+* Créer un utilisateur avec des droits restreints : vous travaillerez au quotidien de préférence à partir de cet utilisateur (principe du moindre privilège). **Notes** :
+  * Ajoutez ce nouvel utilisateur au groupe “docker” pour vous faciliter la vie par la suite.
+  * Vérifiez bien que ce nouvel utilisateur peut se connecter en SSH avant d’effectuer l’étape suivante!
+* Désactiver l’accès SSH de l’utilisateur ```root```
+* Configurer le pare-feu : dans un premier temps, contentez-vous de laisser passer le traffic vers votre port SSH et vers les ports DNS. Nous rajouterons d’autres ports par après. **Note** : Le tutoriel OVH propose d’utiliser ```iptables```, mais n’hésitez pas à lui préférez ```ufw```, qui est nettement plus facile d’utilisation.
+  * Utilisez ```nmap``` pour vérifier que votre pare-feu fonctionne et qu’il n’y a pas de ports non nécessaires encore accessibles.
+  * ```netstat``` peut également vous être utile pour identifier des services qui tournent de manière superflues : une fois identifiés, si vous êtes sûr qu’ils sont inutiles, vous pouvez les éteindre.
+* Installer Fail2ban et le configurer pour éviter les attaques brute-force sur SSH. Vous rajouterez ultérieurement d’autres services au fur et à mesure de leur mise en place.
