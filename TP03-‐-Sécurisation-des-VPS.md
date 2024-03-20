@@ -9,11 +9,16 @@
 
 
 ## Voici un récapitulatif des étapes à réaliser dans ce tutoriel, avec quelques remarques complémentaires :
-
+* Avant toute chose, une fois que vous vous êtes connectés ```ssh debian@{ipv4_vps}```, vous devez absolument changer votre mot de passe ```passwd```!
 * Mettre à jour le système d’exploitation
+  ```sudo apt update && sudo apt upgrade```
 * Modifier le port d’écoute SSH par défaut. Cela vous amènera à modifier la configuration du serveur SSH : vous verrez que cela est similaire à ce que vous avez fait au premier semestre dans les TPs Admin I.
-* Créer un utilisateur avec des droits restreints : vous travaillerez au quotidien de préférence à partir de cet utilisateur (principe du moindre privilège). **Notes** :
+  * Vous devez vous rendre dans le fichier ```/etc/ssh/sshd_config```.
+  * Vous devez aller décommenter la ligne ```Port 22``` tout en changeant aussi le numéro de port.
+  * A présent vous devrez rentrer la commande ```ssh debian@{ipv4_vps} -p{port_défini}``` afin de vous connecter au VPS
+* Créer un utilisateur avec des droits restreints : vous travaillerez au quotidien de préférence à partir de cet utilisateur (principe du moindre privilège). ```useradd {nom}``` Puis changer le mot de passe de ce user ```passwd {nom}```.**Notes** :
   * Ajoutez ce nouvel utilisateur au groupe “docker” pour vous faciliter la vie par la suite.
+    * ```usermod -G groupa,groupb user-name```
   * Vérifiez bien que ce nouvel utilisateur peut se connecter en SSH avant d’effectuer l’étape suivante!
 * Désactiver l’accès SSH de l’utilisateur ```root```
 * Configurer le pare-feu : dans un premier temps, contentez-vous de laisser passer le traffic vers votre port SSH et vers les ports DNS. Nous rajouterons d’autres ports par après. **Note** : Le tutoriel OVH propose d’utiliser ```iptables```, mais n’hésitez pas à lui préférez ```ufw```, qui est nettement plus facile d’utilisation.
