@@ -13,3 +13,4 @@
 [5.1.3 Logging](https://github.com/Zwarmex/admin-II/wiki/5.1.3-Logging)
 
 ## 5.2 Serveur web dynamique
+Jusqu'à maintenant notre serveur web est statique. Nous allons maintenant le rendre dynamique grâce à l'utilisation d'un base de données.
