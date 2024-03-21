@@ -19,6 +19,6 @@ Comme vous nous avez demandé, nous vous rappelons que jusqu'au TP06, un seul co
 
 Cependant Julien a travaillé en collaboration avec Samuel sur les TP1-2-3, Samuel s'est occupé du TP 4 et Julien s'est occupé du TP5 et TP6. 
 
-A partir du TP7, nous avons trouvé un moyen de distinguer qui push ```git commit --author="{ECRIRE_AUTEUR}" -m "{MESSAGE_DU_COMMIT}``` 
+A partir du TP7, nous avons trouvé un moyen de distinguer qui push ```git commit --author="{ECRIRE_AUTEUR}" -m "{MESSAGE_DU_COMMIT}"``` 
 
 Vous verrez donc parfois que Julien est l'auteur du commit mais que c'est le compte de Samuel qui a push sur le repository. Bien à vous.
