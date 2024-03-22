@@ -7,7 +7,7 @@
 <details>
 <summary><a href="https://github.com/Zwarmex/admin-II/wiki/TP05-%E2%80%90-Configuration-du-service-web-public">TP05 ‐ Configuration du service web public</a></summary>
 
-<p> 5.1 Serveur web statique</p>
+<h3> 5.1 Serveur web statique</h3>
 
 <a href="https://github.com/Zwarmex/admin-II/wiki/5.1.1-Mise-en-place-d'un-site-web-statique">5.1.1 Mise en place d'un site web statique</a>
 
