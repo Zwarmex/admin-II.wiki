@@ -7,10 +7,10 @@
 <details>
 <summary><a href="https://github.com/Zwarmex/admin-II/wiki/TP05-%E2%80%90-Configuration-du-service-web-public">TP05 ‐ Configuration du service web public</a></summary>
 
-<h3> 5.1 Serveur web statique</h3>
 
+<a href="https://github.com/Zwarmex/admin-II/wiki/5.1-Serveur-web-statique">5.1 Serveur web statique</a>
 
-<h3>5.2 Serveur web dynamique</h3>
+<a href="https://github.com/Zwarmex/admin-II/wiki/5.2-Serveur-web-dynamique">5.2 Serveur web dynamique</a>
 
 
 </details>
