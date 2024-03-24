@@ -112,5 +112,15 @@ sudo apt update && sudo apt upgrade
 ```
 
 -   Il est donc toujours a jour car nous faisons souvent ces commandes et la mise en place d'un **cronjob** qui effectue régulièrement les mises à jour.
+En utilisant la commande 
+```shell
+crontab -e
+```
+on peut modifier les cronjobs et leur fréquence d'éxecution.
+Par exemple on a installé un cronjob qui effectue tous les jours à 5 heures du matin les mises a jour.
+Il suffit d'écrire cette ligne lors de l'éxecution de la commande au dessus :
+```shell
+sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt clean -y > /dev/null 2>&1
+```
 -   La plupart de nos images contiennent les images **latest** de sources vérifiées par Docker Hub.
 -   Les seuls ports ouverts sont pour le DNS, le HTTP et le HTTPS.
