@@ -19,6 +19,8 @@
 <h3>5.2 Serveur web dynamique</h3>
 
 <a href="https://github.com/Zwarmex/admin-II/wiki/5.2.1-Installation-de-la-DB">5.2.1 Installation de la DB</a>
+
+<a href"https://github.com/Zwarmex/admin-II/wiki/5.2.2-Premier-script-PHP">5.2.2 Premier script PHP</a>
 </details>
 
 
