@@ -117,7 +117,9 @@ En utilisant la commande
 crontab -e
 ```
 on peut modifier les cronjobs et leur fréquence d'éxecution.
+
 Par exemple on a installé un cronjob qui effectue tous les jours à 5 heures du matin les mises a jour.
+
 Il suffit d'écrire cette ligne lors de l'éxecution de la commande au dessus :
 ```shell
 sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt clean -y > /dev/null 2>&1
