@@ -111,6 +111,6 @@ Lors de l'installation du Docker Engine il a été ajouté aux paquets à mettre
 sudo apt update && sudo apt upgrade
 ```
 
--   Il est donc toujours a jour car nous faisons souvent ces commandes.
+-   Il est donc toujours a jour car nous faisons souvent ces commandes et la mise en place d'un **cronjob** qui effectue régulièrement les mises à jour.
 -   La plupart de nos images contiennent les images **latest** de sources vérifiées par Docker Hub.
 -   Les seuls ports ouverts sont pour le DNS, le HTTP et le HTTPS.
