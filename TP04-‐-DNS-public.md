@@ -135,3 +135,8 @@ Et la réponse à cette commande est :
 www.l1-3.ephec-ti.be.   72195   IN      A       54.37.15.74
 www.l1-3.ephec-ti.be.   3200171710 IN   RRSIG   A 13 4 86400 20240331203033 20240324175324 27205 l1-3.ephec-ti.be. US5sUZKCqFblBVS4QdZK1ivjsFQMQtdArpTsfNYNBiTZRUoViQDBWwNm nloJ5b44zlXMW4vAvYv3btysKAAAyg==
 ```
+
+Un fois tout celà fait, il est nécessaire de transmettre notre DS à la zone parent. Pour ce faire, il vous suffit de vous rendre à l'endroit où se trouve vos clés (généralement dans /etc/bind ou /var/cache/bind) et de faire cette commande ```dnssec-dsfromkey -f K<key-id>+<key-tag>.key <votre-zone>``` et voici un exemple de ce que vous devriez recevoir : 
+```bash
+l1-3.ephec-ti.be. IN DS 15246 13 2 C43B94A2920B06BA7C3A01DB95D8EBBE7800B647021BA7EB6F387EE0734CD955
+```
