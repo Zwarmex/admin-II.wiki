@@ -52,8 +52,11 @@ Notre serveur Web. Ports : 80 (HTTP), 443 (HTTPS)
 
 ## 3.2 Lister les vulnérabilités et menaces pesant sur ces biens
 
-Vulnérabilités : Injections SQL, Cross-Site Scripting (XSS), déni de service.
-Menaces : Vol de données, défacement de site web.
+Voici les vulnérabilités et les menaces principales :
+- Injections SQL
+- Cross-Site Scripting (XSS)
+- Déni de service.
+Menaces principales : Vol de données, défacement de site web, ...
 
 ## 3.3 Evaluer les risques
 
