@@ -42,13 +42,36 @@ Voici les vulnérabilités et les menaces principales :
 -   Plan de reprise d'activité (Disaster Recovery Plan) pour minimiser les impacts en cas d'incident.
 -   Utilisation de métriques RPO et RTO pour planifier la récupération en cas d'incident.
 
-## 1.6 Evaluer et maintenir les contre-mesures
-
-- Plan de Reprise d'Activité (Disaster Recovery Plan) : Élaboration d'un plan détaillé pour restaurer les hôtes Docker en cas de panne ou de compromission. Ce plan inclut des procédures de sauvegarde régulières des données critiques et des configurations système.
-
 # 2. Service DNS
 
 # 3. Service Web
+
+## 3.1 Identifier les biens à protéger
+
+Notre serveur Web. Ports : 80 (HTTP), 443 (HTTPS)
+
+## 3.2 Lister les vulnérabilités et menaces pesant sur ces biens
+
+Vulnérabilités : Injections SQL, Cross-Site Scripting (XSS), déni de service.
+Menaces : Vol de données, défacement de site web.
+
+## 3.3 Evaluer les risques
+
+| #   | Menace                                   | Probabilité | Impact | Estimation du Risque | Contre-Mesure                                    |
+| --- | ---------------------------------------- | ----------- | ------ | -------------------- | ------------------------------------------------ |
+| 1   | Injections SQL (Service Web)             | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu applicatif               |
+| 2   | Cross-Site Scripting (XSS) (Service Web) | Faible      | Moyen  | Moyen                | Sécurisation des configurations des serveurs web |
+| 3   | Déni de service (Service Web)            | Moyenne     | Moyen  | Moyen                | Surveillance et prévention des attaques DoS      |
+
+## 3.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
+
+-   Utilisation de pare-feu applicatif pour détecter et bloquer les injections SQL et les attaques XSS.
+-   Sécurisation des configurations des serveurs web pour prévenir les attaques par déni de service.
+
+## 3.5 Prévoir les risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
+
+-   Détection et Réaction aux Attaques Web : Installation de systèmes de détection d'intrusion pour surveiller en temps réel les attaques contre les services web. Des mécanismes de réaction automatique peuvent être mis en place pour bloquer les adresses IP malveillantes.
+-   Plan de Restauration de Sites Web : Élaboration d'un plan détaillé pour restaurer les sites web en cas de compromission, y compris la restauration à partir de sauvegardes et la vérification de l'intégrité du code source.
 
 # 4. Service Mail
 
