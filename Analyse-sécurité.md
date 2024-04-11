@@ -44,8 +44,7 @@ Voici les vulnérabilités et les menaces principales :
 
 ## 1.6 Evaluer et maintenir les contre-mesures
 
--   Veille technologique régulière pour rester informé des nouvelles menaces et des meilleures pratiques en matière de sécurité.
--   Révision périodique des politiques de sécurité et des contre-mesures en fonction de l'évolution des menaces.
+- Plan de Reprise d'Activité (Disaster Recovery Plan) : Élaboration d'un plan détaillé pour restaurer les hôtes Docker en cas de panne ou de compromission. Ce plan inclut des procédures de sauvegarde régulières des données critiques et des configurations système.
 
 # 2. Service DNS
 
