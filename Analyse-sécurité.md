@@ -34,7 +34,7 @@ Voici les vulnérabilités et les menaces principales :
 
 ## 1.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
 
--   Mise en place d'une politique de sécurité robuste pour les connexions SSH.
+-   Mise en place d'une politique de sécurité robuste pour les connexions SSH. Changement du port par défaut (22), choisir un mot de passe robuste et de longueur suffisante. Désactiver l'accès à root en ssh et ne laisser que l'accès à un user avec le moins de privillège possible.
 -   Surveillance continue des conteneurs Docker pour détecter les vulnérabilités.
 
 ## 1.5 Prévoir les risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
