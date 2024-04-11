@@ -51,3 +51,15 @@ Voici les vulnérabilités et les menaces principales :
 # 3. Service Web
 
 # 4. Service Mail
+
+# 5. Amélioration continue
+
+## Veille Technologique :
+
+-   Analyse des Tendances en Sécurité : Surveillance régulière des nouvelles tendances en matière de sécurité informatique, y compris les techniques d'attaque émergentes et les vulnérabilités récemment découvertes.
+-   Évaluation des Solutions de Sécurité : Étude des nouvelles technologies et des solutions de sécurité pour déterminer leur pertinence pour l'infrastructure Docker, en tenant compte des besoins spécifiques de chaque service.
+
+## Révision des Politiques et des Contre-Mesures :
+
+-   Audits de Sécurité Réguliers : Réalisation périodique d'audits de sécurité pour évaluer l'efficacité des politiques et des contre-mesures en place, en identifiant les lacunes potentielles et en proposant des améliorations.
+-   Formation et Sensibilisation : Sensibilisation continue des utilisateurs et du personnel technique aux bonnes pratiques en matière de sécurité, y compris la formation sur la gestion des mots de passe, la détection des attaques par phishing, et les procédures d'urgence en cas d'incident de sécurité.
