@@ -44,6 +44,34 @@ Voici les vulnérabilités et les menaces principales :
 
 # 2. Service DNS
 
+## 2.1 Identifier les biens à protéger
+
+Notre serveur DNS. Port : 53 (UDP/TCP)
+
+## 2.2 Lister les vulnérabilités et menaces pesant sur ces biens
+
+Voici les vulnérabilités et les menaces principales :
+
+-   Spoofing DNS (Interception de trafic DNS)
+-   Attaques DDoS(altération de réponses DNS)
+
+## 2.3 Evaluer les risques
+
+| #   | Menace                      | Probabilité | Impact | Estimation du Risque | Contre-Mesure                          |
+| --- | --------------------------- | ----------- | ------ | -------------------- | -------------------------------------- |
+| 1   | Spoofing DNS (Service DNS)  | Faible      | Moyen  | Moyen                | Utilisation de DNSSEC                  |
+| 2   | Attaques DDoS (Service DNS) | Moyenne     | Moyen  | Moyen                | Mise en place de protections anti-DDoS |
+
+## 2.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
+
+-   Utilisation de DNSSEC pour sécuriser les réponses DNS.
+-   Mise en place de protections contre les attaques DDoS.
+
+## 2.5 Prévoir les risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
+
+-   Surveillance du Trafic DNS : Mise en place de systèmes de surveillance pour détecter toute anomalie dans le trafic DNS, telles que des pics de requêtes ou des réponses inhabituelles.
+-   Procédures de Réaction aux Attaques DDoS : Développement de procédures spécifiques pour réagir aux attaques DDoS, notamment en redirigeant le trafic vers des serveurs de secours ou en filtrant le trafic malveillant.
+
 # 3. Service Web
 
 ## 3.1 Identifier les biens à protéger
@@ -77,6 +105,36 @@ Menaces principales : Vol de données, défacement de site web, ...
 -   Plan de Restauration de Sites Web : Élaboration d'un plan détaillé pour restaurer les sites web en cas de compromission, y compris la restauration à partir de sauvegardes et la vérification de l'intégrité du code source.
 
 # 4. Service Mail
+
+## 4.1 Identifier les biens à protéger
+
+Nous possédons un serveur DNS (container). Ports : 25 (SMTP), 143 (IMAP), 993 (IMAPS)
+
+## 4.2 Lister les vulnérabilités et menaces pesant sur ces biens
+
+Voici les vulnérabilités et les menaces principales :
+
+-   Spam
+-   Phishing (Vol de données sensibles)
+-   Attaques par force brute sur les comptes mail (compromission de comptes mail)
+
+## 4.3 Evaluer les risques
+
+| #   | Menace                                                       | Probabilité | Impact | Estimation du Risque | Contre-Mesure                                |
+| --- | ------------------------------------------------------------ | ----------- | ------ | -------------------- | -------------------------------------------- |
+| 1   | Spam (Service Mail)                                          | Moyenne     | Moyen  | Moyen                | Filtres anti-spam avancés                    |
+| 2   | Phishing (Service Mail)                                      | Faible      | Élevé  | Moyen                | Sensibilisation et surveillance              |
+| 3   | Attaques par force brute sur les comptes mail (Service Mail) | Moyenne     | Moyen  | Moyen                | Renforcement des politiques de mots de passe |
+
+## 4.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
+
+-   Filtres anti-spam et anti-phishing avancés.
+-   Renforcement des politiques de mots de passe et surveillance des tentatives de connexion suspectes.
+
+## 4.5 Prévoir les risques résiduels et organiser la réaction en cas d’incident (détection, réaction et récupération)
+
+-   Surveillance des Activités Anormales : Mise en place de systèmes de surveillance pour détecter les activités suspectes sur les serveurs de messagerie, telles que l'envoi massif de courriels ou les tentatives répétées de connexion.
+-   Réponse aux Incidents de Sécurité : Développement de procédures pour répondre rapidement aux incidents de sécurité liés au service de messagerie, notamment en bloquant les comptes compromis et en alertant les utilisateurs concernés.
 
 # 5. Amélioration continue
 
