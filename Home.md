@@ -26,4 +26,4 @@ A partir du TP7, nous avons trouvé un moyen de distinguer qui push ```git commi
 
 Vous verrez donc parfois que Julien (Zwarmex) est l'auteur du commit mais que c'est le compte de Samuel (Samaze123) qui a push sur le repository. Bien à vous.
 
-**Pour tout ce qui est Docker Swarm et Docker Stack notre code se trouve sur ce répository : https://github.com/Zwarmex/woodytoys-admin2 **
+**Pour tout ce qui est Docker Swarm et Docker Stack notre code se trouve sur ce répository : https://github.com/Zwarmex/woodytoys-admin2**
