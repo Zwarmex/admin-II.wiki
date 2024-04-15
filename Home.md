@@ -25,3 +25,5 @@ Cependant Julien a travaillé en collaboration avec Samuel sur les TP1-2-3, Samu
 A partir du TP7, nous avons trouvé un moyen de distinguer qui push ```git commit --author="{ECRIRE_AUTEUR}" -m "{MESSAGE_DU_COMMIT}"``` 
 
 Vous verrez donc parfois que Julien (Zwarmex) est l'auteur du commit mais que c'est le compte de Samuel (Samaze123) qui a push sur le repository. Bien à vous.
+
+**Pour tout ce qui est Docker Swarm et Docker Stack notre code se trouve sur ce répository : https://github.com/Zwarmex/woodytoys-admin2 **
