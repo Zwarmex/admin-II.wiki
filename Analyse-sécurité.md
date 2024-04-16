@@ -1,6 +1,6 @@
 # Schéma réseau
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1227961282561441856/Capture_decran_2024-04-11_a_14.38.52.png?ex=662a4f10&is=6617da10&hm=0c9561169b1e8e8061af99809993a83963a34cd9a1d6a668a29ad8a7b7ce9014&" alt="Schema réseau de notre entreprise">
+<img src="https://cdn.discordapp.com/attachments/921010801568010280/1229860349319053452/Schema-reseau-admin-2.jpeg?ex=663137b4&is=661ec2b4&hm=faab4005ca0c5574f7dbb0c511107165d97b2ba343401ed74b10ec9abc5fc46f&" alt="Schema réseau de notre entreprise">
 
 # 1. VPS
 
