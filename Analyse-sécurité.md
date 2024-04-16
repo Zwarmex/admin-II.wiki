@@ -29,8 +29,8 @@ Voici les vulnérabilités et les menaces principales :
 
 | #   | Menace                                                        | Probabilité | Impact | Estimation du Risque | Contre-Mesure                               |
 | --- | ------------------------------------------------------------- | ----------- | ------ | -------------------- | ------------------------------------------- |
-| 1   | Attaques par force brute sur SSH (Hôtes Docker)               | Moyenne     | Élevé  | Élevé                | Politique de sécurité renforcée pour SSH    |
-| 2   | Vulnérabilités de sécurité dans les conteneurs (Hôtes Docker) | Moyenne     | Élevé  | Élevé                | Surveillance continue des conteneurs Docker |
+| 1   | Attaques par force brute sur SSH                | Moyenne     | Élevé  | Élevé                | Politique de sécurité renforcée pour SSH    |
+| 2   | Vulnérabilités de sécurité dans les conteneurs  | Moyenne     | Élevé  | Élevé                | Surveillance continue des conteneurs Docker |
 
 ## 1.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
 
@@ -59,8 +59,8 @@ Voici les vulnérabilités et les menaces principales :
 
 | #   | Menace                      | Probabilité | Impact | Estimation du Risque | Contre-Mesure                          |
 | --- | --------------------------- | ----------- | ------ | -------------------- | -------------------------------------- |
-| 1   | Spoofing DNS (Service DNS)  | Faible      | Moyen  | Moyen                | Utilisation de DNSSEC                  |
-| 2   | Attaques DDoS (Service DNS) | Moyenne     | Moyen  | Moyen                | Mise en place de protections anti-DDoS |
+| 1   | Spoofing DNS   | Faible      | Moyen  | Moyen                | Utilisation de DNSSEC                  |
+| 2   | Attaques DDoS  | Moyenne     | Moyen  | Moyen                | Mise en place de protections anti-DDoS |
 
 ## 2.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
 
@@ -90,9 +90,9 @@ Menaces principales : Vol de données, défacement de site web, ...
 
 | #   | Menace                                   | Probabilité | Impact | Estimation du Risque | Contre-Mesure                                    |
 | --- | ---------------------------------------- | ----------- | ------ | -------------------- | ------------------------------------------------ |
-| 1   | Injections SQL (Service Web)             | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu applicatif               |
-| 2   | Cross-Site Scripting (XSS) (Service Web) | Faible      | Moyen  | Moyen                | Sécurisation des configurations des serveurs web |
-| 3   | Déni de service (Service Web)            | Moyenne     | Moyen  | Moyen                | Surveillance et prévention des attaques DoS      |
+| 1   | Injections SQL              | Moyenne     | Élevé  | Élevé                | Utilisation de pare-feu applicatif               |
+| 2   | Cross-Site Scripting (XSS)  | Faible      | Moyen  | Moyen                | Sécurisation des configurations des serveurs web |
+| 3   | Déni de service             | Moyenne     | Moyen  | Moyen                | Surveillance et prévention des attaques DoS      |
 
 ## 3.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
 
@@ -122,9 +122,9 @@ Voici les vulnérabilités et les menaces principales :
 
 | #   | Menace                                                       | Probabilité | Impact | Estimation du Risque | Contre-Mesure                                |
 | --- | ------------------------------------------------------------ | ----------- | ------ | -------------------- | -------------------------------------------- |
-| 1   | Spam (Service Mail)                                          | Moyenne     | Moyen  | Moyen                | Filtres anti-spam avancés                    |
-| 2   | Phishing (Service Mail)                                      | Faible      | Élevé  | Moyen                | Sensibilisation et surveillance              |
-| 3   | Attaques par force brute sur les comptes mail (Service Mail) | Moyenne     | Moyen  | Moyen                | Renforcement des politiques de mots de passe |
+| 1   | Spam                                           | Moyenne     | Moyen  | Moyen                | Filtres anti-spam avancés                    |
+| 2   | Phishing                                       | Faible      | Élevé  | Moyen                | Sensibilisation et surveillance              |
+| 3   | Attaques par force brute sur les comptes mail  | Moyenne     | Moyen  | Moyen                | Renforcement des politiques de mots de passe |
 
 ## 4.4 Choisir et mettre en oeuvre des contre-mesures pour contrer les risques
 
