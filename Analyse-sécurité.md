@@ -2,6 +2,8 @@
 
 <img src="https://cdn.discordapp.com/attachments/921010801568010280/1229860349319053452/Schema-reseau-admin-2.jpeg?ex=663137b4&is=661ec2b4&hm=faab4005ca0c5574f7dbb0c511107165d97b2ba343401ed74b10ec9abc5fc46f&" alt="Schema réseau de notre entreprise">
 
+# A savoir : Zwarmex = Julien & Samaze123 = Samuel
+
 # 1. VPS
 
 ## 1.1 Identifier les biens à protéger
