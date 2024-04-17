@@ -25,7 +25,7 @@ Avant de continuer le tp, il faut s'assurer d'avoir un compte sur [Docker Hub](h
 
 ## 1.1. Construire votre image docker
 
-On va ici construire notre propre image docker. On va partir d'un ```Dockerfile]]]
+On va ici construire notre propre image docker. On va partir d'un `Dockerfile`
 
 ```dockerfile
 FROM nginx:1.25.4
