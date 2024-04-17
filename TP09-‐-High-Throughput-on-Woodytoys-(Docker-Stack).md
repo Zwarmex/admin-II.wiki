@@ -1,5 +1,3 @@
-**Pour tout ce qui est Docker Swarm et Docker Stack notre code se trouve sur ce répository : https://github.com/Zwarmex/woodytoys-admin2**
-
 # A REGARDER : CDN NE VEUT PAS
 
 # 1. Docker Stack
@@ -303,8 +301,7 @@ Temps de charge sans le CDN :
 <img src="https://media.discordapp.net/attachments/921010801568010280/1230079162828460082/load-sans-cdn.png?ex=6632037e&is=661f8e7e&hm=117d1de734aea6338c7ce98df9f3b991e89d9e1751930d1985c07cf7d38b6c43&=&format=webp&quality=lossless&width=2160&height=1130">
 
 Temps de charge avec le CDN :
-# A REGARDER
-<img src="">
+<img src="https://media.discordapp.net/attachments/921010801568010280/1230103831975694446/Capture_decran_2024-04-17_a_12.32.12.png?ex=66321a77&is=661fa577&hm=ec85c33d83e1d48807ced86ada9508441abe571fc751687f53db5fb9fc0ca4e3&=&format=webp&quality=lossless&width=2160&height=112">
 
 # 4. Load balancer
 
