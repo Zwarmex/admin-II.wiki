@@ -10,6 +10,7 @@ Voici la table des matières :
 * [TP06 - Sécurisation du service web public](https://github.com/Zwarmex/admin-II/wiki/TP06-%E2%80%90-S%C3%A9curisation-du-service-web-public)
 * [TP07 - Sécurisation du service mail](https://github.com/Zwarmex/admin-II/wiki/TP07-%E2%80%90-S%C3%A9curisation-du-service-mail)
 * [TP08 - Docker Swarm](https://github.com/Zwarmex/admin-II/wiki/TP08-%E2%80%90-Docker-Swarm)
+* [TP09 ‐ High Throughput on Woodytoys (Docker Stack)](https://github.com/Zwarmex/admin-II/wiki/TP09-%E2%80%90-High-Throughput-on-Woodytoys-(Docker-Stack))
 * [Analyse de sécurité](https://github.com/Zwarmex/admin-II/wiki/Analyse-s%C3%A9curit%C3%A9)
 
 
