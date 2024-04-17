@@ -1,5 +1,3 @@
-# A REGARDER : CDN NE VEUT PAS
-
 # 1. Docker Stack
 
 Docker Stack, c’est simplement Docker Compose pour Swarm. Un docker-compose.yml classique peut être lancé avec docker stack (la commande complète est `docker stack -c docker-compose.yml <votre_stack>` ).
