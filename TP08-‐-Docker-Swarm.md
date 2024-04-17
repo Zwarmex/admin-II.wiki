@@ -1,5 +1,3 @@
-**Pour tout ce qui est Docker Swarm et Docker Stack notre code se trouve sur ce répository : https://github.com/Zwarmex/woodytoys-admin2**
-
 # Éléments clés de Docker Swarm
 
 | Elément | Description                                                                                                                                          |
@@ -36,17 +34,17 @@ COPY ./index.html /usr/share/nginx/html/
 Notez qu’on n’a pas modifié la configuration de Nginx car sa configuration par défaut nous suffira. Cependant, nous allons rajouter une petite page HTML afin de personnaliser un peu notre image.
 
 Pour rappel, vous pouvez builder votre image comme cela (notez qu’on inclut votre user docker hub pour plus de simplicité par la suite).
-
+```bash
 docker build -t votre_user_sur_docker_hub/image_name:version .
-
-1.2. Publication de votre Image Docker
+```
+## 1.2. Publication de votre Image Docker
 docker login
 
 (Il vous demandera vos user & password de votre compte docker hub )
 
-docker push votre_user_sur_docker_hub/image_name:version
+`docker push votre_user_sur_docker_hub/image_name:version`
 
-Et c’est aussi simple que ca ;) Pour vérifier : vous pouvez checker votre compte dockerhub et lancer un `docker run -p 8080:80 user/image:version’ sur un autre VPS.
+Et c’est aussi simple que ca ;) Pour vérifier : vous pouvez checker votre compte dockerhub et lancer un `docker run -p 8080:80 user/image:version` sur un autre VPS.
 
 # 2. Mise en place de votre Swarm
 
@@ -56,17 +54,17 @@ Ce chapitre est fortement inspiré du tuto officiel, nous vous invitons à vous 
 
 Pour initialiser un Swarm, il suffit de taper, dans votre premier VPS:
 
-docker swam init
+`docker swam init`
 
 Faites bien attention à l’output de cette commande ; vous y trouverez la commande à taper sur vos autres VPS pour qu’ils puissent rejoindre le cluster. Cette commande sera du type :
 
-docker swarm join <token>
+`docker swarm join <token>`
 
 Vous pouvez rajouter également rajouter des nodes qui seraient derrière un NAT, tel que votre ordinateur. Cependant, il est possible que les restrictions EPHEC ne vous le permettent pas de le faire lors du TP.
 
 Pour voir si votre docker host fait bien partie d’un Docker Swarm, vous pouvez taper ceci:
 
-docker info (et regardez dans la section 'swarm')
+`docker info` (et regardez dans la section 'swarm')
 
 ## 2.2. Gestion des Node
 
