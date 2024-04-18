@@ -1,3 +1,5 @@
+# LE CODE DU TP SE TROUVE [ICI](https://github.com/Zwarmex/woodytoys-admin2)
+
 # 1. Docker Stack
 
 Docker Stack, c’est simplement Docker Compose pour Swarm. Un docker-compose.yml classique peut être lancé avec docker stack (la commande complète est `docker stack -c docker-compose.yml <votre_stack>` ).
@@ -295,6 +297,116 @@ Une solution gratuite permettant de faire est ‘gcore’. Il vous faudra donc y
 <img src="https://media.discordapp.net/attachments/921010801568010280/1230081302951104542/Capture_decran_2024-04-17_a_11.03.52.png?ex=6632057c&is=661f907c&hm=556e4cc00b6e4dde188f1d3d225f0a4b58aea9f27efcd2ec833a6c0d724bba9c&=&format=webp&quality=lossless&width=1100&height=552">
 <img src="https://cdn.discordapp.com/attachments/921010801568010280/1230079129819545610/Capture_decran_2024-04-17_a_10.52.54.png?ex=66320376&is=661f8e76&hm=66fccd3128d1869bb3e2393c4270dcd626e12644255014e142a6ce2629f04296&">
 
+Une fois que vous avez terminé la configuration vous devez effectuer quelques changement dans le fichier `index.html` comme suit :
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Woody Stuff</title>
+        <link
+            href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css"
+            rel="stylesheet" />
+        <script
+            src="https://unpkg.com/htmx.org@1.9.11"
+            integrity="sha384-0gxUXCCR8yv9FM2b+U3FDbsKthCI66oH5IA9fHppQq9DDMHuMauqq1ZHBpJxQ0J0"
+            crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <img
+            style="position: absolute ; top:0 ; left: 0; z-index: -100;"
+            src="http://www.l1-3.ephec-ti.be/5mo.jpg"
+            alt="image sans CDN" />
+        <img src="http://cdn.l1-3.ephec-ti.be/5mo.jpg" alt="image avec CDN" />
+        <div class="container mx-auto px-4 mt-8">
+            <h1 class="text-3xl font-bold mb-4">Woody stuff</h1>
+
+            <table class="table-auto border-collapse w-full">
+                <thead>
+                    <tr>
+                        <th
+                            class="px-4 py-2 bg-gray-200 text-gray-600 border-bottom">
+                            Bouton
+                        </th>
+                        <th
+                            class="px-4 py-2 bg-gray-200 text-gray-600 border-bottom">
+                            Données
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="px-4 py-2 border-bottom">
+                            <button
+                                hx-get="/api/fast"
+                                hx-target="#data1"
+                                class="bg-blue-500 text-white font-bold py-2 px-4 rounded">
+                                Fast
+                            </button>
+                        </td>
+                        <td class="px-4 py-2 border-bottom">
+                            <div
+                                id="data1"
+                                class="border border-gray-300 p-2"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border-bottom">
+                            <button
+                                hx-get="/api/slow_static"
+                                hx-target="#data2"
+                                class="bg-green-500 text-white font-bold py-2 px-4 rounded">
+                                slow static
+                            </button>
+                        </td>
+                        <td class="px-4 py-2 border-bottom">
+                            <div
+                                id="data2"
+                                class="border border-gray-300 p-2"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border-bottom">
+                            <button
+                                hx-get="/api/slow_dynamic"
+                                hx-target="#data3"
+                                class="bg-red-500 text-white font-bold py-2 px-4 rounded">
+                                slow dynamic
+                            </button>
+                        </td>
+                        <td class="px-4 py-2 border-bottom">
+                            <div
+                                id="data3"
+                                class="border border-gray-300 p-2"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border-bottom">
+                            <button
+                                hx-post="api/database"
+                                hx-target="#data4"
+                                class="bg-purple-500 text-white font-bold py-2 px-4 rounded">
+                                Database
+                            </button>
+                        </td>
+                        <td class="px-4 py-2 border-bottom">
+                            <div
+                                id="data4"
+                                class="border border-gray-300 p-2"></div>
+                            <!--                <input type="text" hx-trigger="beforeRequest" hx-post="api/data4" name="data" class="mt-2 w-full border border-gray-300 px-2 py-1">-->
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
+```
+
+Enfaite il faut changer la source de l'image afin de mettre notre CDN en place.
+
 Temps de charge sans le CDN :
 <img src="https://media.discordapp.net/attachments/921010801568010280/1230079162828460082/load-sans-cdn.png?ex=6632037e&is=661f8e7e&hm=117d1de734aea6338c7ce98df9f3b991e89d9e1751930d1985c07cf7d38b6c43&=&format=webp&quality=lossless&width=2160&height=1130">
 
@@ -304,6 +416,152 @@ Temps de charge avec le CDN :
 # 4. Load balancer
 
 Jusqu’à présent, nous avions utilisé le load balancer intégré de Docker Swarm combiné avec Nginx (pour les redirections). Aujourd’hui, nous allons mettre en place Traefik afin de remplacer ces deux éléments. [DOCUMENTATION OFFICIELLE](https://doc.traefik.io/traefik/v1.7/user-guide/swarm-mode/)
+
+On va commencer par créer le réseau pour Traefik `docker network create --driver=overlay traefik-net`.
+On va ensuite créer le container mais avant ça nous devons couper/supprimer le reverse proxy qui utilise le même port `docker service rm woody-reverse`
+
+```Dockerfile
+  traefik:
+    image: traefik:1.7
+    command: >
+      --docker \
+      --docker.swarmMode \
+      --docker.domain=traefik \
+      --docker.watch \
+      --api
+    ports:
+      - "80:80"
+      - "8080:8080"
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"
+    networks:
+      - traefik-net
+    deploy:
+      placement:
+        constraints:
+          - node.role == manager
+```
+
+On va maintenant créer un service test:
+
+```bash
+docker service create \
+  --name whoami0 \
+  --label traefik.port=80 \
+  --network traefik-net \
+  traefik/whoami
+
+
+docker service create \
+  --name whoami1 \
+  --label traefik.port=80 \
+  --network traefik-net \
+  --label traefik.backend.loadbalancer.sticky=true \
+  traefik/whoami
+```
+
+Vous devriez alors les voir dans le dashboard :
+<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230467121335500811/Capture_decran_2024-04-18_a_12.36.54.png?ex=66336cce&is=6620f7ce&hm=86b2174fb514ec5cd5c20040264630d1e4702bacdb379b2d63dc78b7392b72e8&">
+
+Voici le docker compose après toutes les modifications :
+
+```dockerfile
+version: "3.9"
+
+services:
+  db:
+    image: zwarmex/woody_database:latest
+    cap_add:
+      - SYS_NICE
+    restart: always
+    environment:
+      - MYSQL_DATABASE=woody
+      - MYSQL_ROOT_PASSWORD=pass
+    ports:
+      - '3306:3306'
+    networks:
+      - woody_net
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: any
+
+  api:
+    image: zwarmex/woody_api:latest
+    restart: always
+    networks:
+      - woody_net
+    labels: 
+      - "traefik.backend=api"
+      - "traefik.backend.loadbalancer.sticky=true"
+      - "traefik.backend.loadbalancer.swarm=true"
+      - "traefik.api.frontend.backend=BACKEND"
+    depends_on: 
+      - db
+      - redis
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: any
+
+  front:
+    image: zwarmex/woody_front:latest
+    networks:
+      - woody_net
+      - traefik_net
+    labels:
+      - "traefik.http.routers.front.rule=Host(`www.l1-3.ephec-ti.be`)"
+      - "traefik.http.services.front.loadbalancer.server.port=80"
+      - "traefik.http.routers.front.entrypoints=http"
+      - "traefik.port=80"
+    depends_on:
+      - api
+      - traefik
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: any
+
+  traefik:
+    image: traefik:v3.0
+    command:
+      - '--log.level=DEBUG'
+      - '--api.insecure=true'
+      - '--providers.docker=true'
+      - '--providers.docker.exposedbydefault=true'
+      - '--providers.docker.network=traefik_net'
+      - '--entrypoints.http.address=:80'
+    ports:
+      - "80:80"
+      - "8080:8080"
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"
+    networks:
+      - traefik_net
+      - woody_net
+    deploy:
+      placement:
+        constraints:
+          - node.role == manager
+
+  redis:
+    image: redis:latest
+    networks:
+      - woody_net
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: any
+
+networks:
+  woody_net:
+    driver: overlay
+  traefik_net:
+    driver: overlay
+```
+
+Et vous devriez voir ceci dans votre dashboard :
+<img src="https://media.discordapp.net/attachments/921010801568010280/1230575428817911888/image.png?ex=6633d1ad&is=66215cad&hm=d1feb99da715df392c4781dfb40cb36222ff11f3ffb94c2e2b13d0d9f0540603&=&format=webp&quality=lossless&width=931&height=662">
 
 # 5. Database
 
