@@ -2,6 +2,19 @@
 
 <img src="https://media.discordapp.net/attachments/921010801568010280/1233312674910310441/Schema-reseau-admin-2_1.png?ex=662ca36f&is=662b51ef&hm=69091d7b6e94a77cfd89c4961afb769dffb752d05dacc19986845e594220c73f&=&format=webp&quality=lossless&width=1700&height=1138" alt="Schema réseau de notre entreprise">
 
+## Explication schéma
+
+Nous avons décidé de n'utiliser qu'un seul VPS au lieu des trois initialement prévus lors des tps car dès le départ nous sommes parti sur un seul VPS et nous ne voulions pas tout changer en cours de route. Le fait que nous avons choisi de travailler que sur un VPs nous a aussi facilité la tâche au point de vue du GitHub car nous travaillions que sur un seul user sur un VPS donc tout le code était tout le tmeps à jour.
+
+On peut voir dans les ports publiés que nous ne retrouvons pas le port pour le PHP ni pour la DB. On a choisit de faire ceci afin que notre infrastructure soit sécurisé et afin de limiter la surface d'attaque. Cependant ces deux containers sont joignable dans le réseau même. Pour accéder à la DB, le serveur web communique avec le serveur PHP via le port 9000. Celui ci communique avec la DB via le port 3306. La base de donnée n'est donc pas accessible directement par l'extérieur.
+
+Nous remarquons aussi sur le schéma que nous avons deux subnets :
+
+-   DMZ avec comme plage réseau 10.0.0.0/24
+-   DB_NET avec comme plage réseau 10.1.0.0/25
+
+Afin que la base de données soit en communication avec le serveur web, le serveur PHP se trouve dans les deux réseaux afin de servir de passerelles, dans le réseau DMS il a comme IP 10.0.0.5 et dans le réseau DB_NET il a comme IP 10.1.0.5.
+
 ## A savoir : Zwarmex = Julien & Samaze123 = Samuel
 
 # Analyse de sécurité
