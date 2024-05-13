@@ -1,6 +1,6 @@
 # Schéma réseau
 
-![image](https://github.com/Zwarmex/admin-II/assets/101929037/fc33cad4-7f2b-4081-8f2c-3f53ba94a5e5)
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/69be79c6-0b79-4c8b-93ce-ec594edb7e0c)
 
 ## Explication schéma
 
