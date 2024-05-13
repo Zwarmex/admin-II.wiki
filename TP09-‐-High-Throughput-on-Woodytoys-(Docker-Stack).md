@@ -559,9 +559,6 @@ networks:
     driver: overlay
 ```
 
-Et vous devriez voir ceci dans votre dashboard :
-<img src="https://media.discordapp.net/attachments/921010801568010280/1230575428817911888/image.png?ex=6633d1ad&is=66215cad&hm=d1feb99da715df392c4781dfb40cb36222ff11f3ffb94c2e2b13d0d9f0540603&=&format=webp&quality=lossless&width=931&height=662">
-
 # 5. Database
 
 La base de données reste un bottleneck. Dans le cadre de ce TP, on aura pas l’occasion de mettre en place une des solution possible, mais pouvez vous en expliquer une ?
