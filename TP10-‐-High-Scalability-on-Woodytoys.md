@@ -151,7 +151,7 @@ RabbitMQ est comme une boite aux lettres, un bureau de poste et le facteur. Il a
 
 Les trois ne sont pas obligé de se trouver sur le même hôte. Une application peut être Producer et Consumer au même moment.
 
-<img src="https://cdn.discordapp.com/attachments/873631545431302235/1236231924196835368/image.png?ex=66374232&is=6635f0b2&hm=a2551dc82f0a83865c7be4ae617e2c3d6eea710c9a4015d9497f2cc65663bbb8&" alt="Schéma fonctionnement RabbitMQ">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/9e9dfd9a-691a-46f6-8abd-ac6b8ae7c4b6)
 
 P = Producer C = Consumer
 
