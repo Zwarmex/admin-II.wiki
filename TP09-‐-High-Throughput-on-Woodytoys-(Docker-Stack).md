@@ -111,15 +111,15 @@ Vous verrez, qu’en utilisant ce code, vous aurez des ralentissements ‘artifi
 
 Lorsque l'on clique sur le bouton "slow static" et que nous regardons la console web tools voici ce que l'on remarque :
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1229770331019935845/Capture_decran_2024-04-16_a_14.27.11.png?ex=6630e3de&is=661e6ede&hm=0dad7ec997e5b5ddca0e58c23c6ee95beec254106586181db8bacd72ed2ef09f&" alt="Web tools network">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/5b94f70e-c03b-4ce2-b73d-df5f5e937ab3)
 
 On voit effectivement que le serveur met énormément de temps pour nous répondre. Et voici le résultat avec un `time wget` :
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1229771195377909820/Capture_decran_2024-04-16_a_14.31.36.png?ex=6630e4ad&is=661e6fad&hm=0bd04d68927b53bb5304f098456820ca7d64679e02fa726ed9c167263d36ed9e&" alt="time wget capture">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/8bf9c684-ec9a-46a2-9db6-b65ae9c8ef81)
 
 Lorsque l'on regarde les services déployer on remarque qu'il n'y a qu'un seul replicas, nous allons essayer d'augmenter ce nombre afin de voir si ça arrange le problème.
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1229771837953671228/Capture_decran_2024-04-16_a_14.33.59.png?ex=6630e546&is=661e7046&hm=bed6afae3a152482c556f58bcc8c8192ef2e21a284aace10ceabf01fa199f9ce&" alt="docker service ls capture">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/eb0ac173-f453-42d6-8940-5f17b9e64255)
 
 Observez et identifiez ces limitations à l’aide d’outils comme la console web ou en faisant un `time wget <votre_url>`. Puis augmentez le nombre de replicas (note : vous ne devez pas stopper pour la mettre à jour).
 
@@ -282,7 +282,7 @@ Une fois ces changements effectués il suffit de redéployer notre stack `docker
 -   de combien ?
     -   On passe de 10.05s à 38ms
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230079129555308585/Capture_decran_2024-04-17_a_10.52.12.png?ex=66320376&is=661f8e76&hm=a1024f83e54f0f97413a2f456ac9138ae74d9784b4dd4cc9fa76f5ead7a5927c&">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/fbfe2cc6-7ee0-4c81-a690-a71ba4aa7371)
 
 # 3. CDN
 
@@ -292,10 +292,11 @@ Les solutions habituelles de CDN (tel que cloudflare) impliquent souvent de leur
 
 Une solution gratuite permettant de faire est ‘gcore’. Il vous faudra donc y créer un compte et suivre [cette procédure](https://gcore.com/docs/cdn/cdn-resource-options/general/create-and-set-a-custom-domain-for-the-content-delivery-via-cdn).
 
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230079129324617729/Capture_decran_2024-04-17_a_10.22.07.png?ex=66320376&is=661f8e76&hm=9f7cf4deadf02386fb64291625c81d90f0859c5f2fe439dd057ebb8af4acefdd&">
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230079128988942347/Capture_decran_2024-04-17_a_10.22.01.png?ex=66320376&is=661f8e76&hm=4b06ddef17cbe0340fdcdce76a00a4e3cf15e62082d06fee0e55258123dd22b1&">
-<img src="https://media.discordapp.net/attachments/921010801568010280/1230081302951104542/Capture_decran_2024-04-17_a_11.03.52.png?ex=6632057c&is=661f907c&hm=556e4cc00b6e4dde188f1d3d225f0a4b58aea9f27efcd2ec833a6c0d724bba9c&=&format=webp&quality=lossless&width=1100&height=552">
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230079129819545610/Capture_decran_2024-04-17_a_10.52.54.png?ex=66320376&is=661f8e76&hm=66fccd3128d1869bb3e2393c4270dcd626e12644255014e142a6ce2629f04296&">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/549a0cd5-7e1e-4afe-a34c-05904dbebcdd)
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/1e672f37-6a93-41ba-8189-d4daefcb274b)
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/9db4b3af-98d3-4c79-a3ac-a2ce3d76cc32)
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/8d9c5601-2ec3-493a-9a9f-72a67bc2eaa3)
+
 
 Une fois que vous avez terminé la configuration vous devez effectuer quelques changement dans le fichier `index.html` comme suit :
 
@@ -406,12 +407,10 @@ Une fois que vous avez terminé la configuration vous devez effectuer quelques c
 ```
 
 Enfaite il faut changer la source de l'image afin de mettre notre CDN en place.
+On voit que sans le CDN, il faut 11,16 secondes afin de charger l'image et il ne faut que 71 ms avec le CDN :
 
-Temps de charge sans le CDN :
-<img src="https://media.discordapp.net/attachments/921010801568010280/1230079162828460082/load-sans-cdn.png?ex=6632037e&is=661f8e7e&hm=117d1de734aea6338c7ce98df9f3b991e89d9e1751930d1985c07cf7d38b6c43&=&format=webp&quality=lossless&width=2160&height=1130">
 
-Temps de charge avec le CDN :
-<img src="https://media.discordapp.net/attachments/921010801568010280/1230103831975694446/Capture_decran_2024-04-17_a_12.32.12.png?ex=66321a77&is=661fa577&hm=ec85c33d83e1d48807ced86ada9508441abe571fc751687f53db5fb9fc0ca4e3&=&format=webp&quality=lossless&width=2160&height=112">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/c2256913-3eb4-4cb5-b9c3-8dc97f1683a6)
 
 # 4. Load balancer
 
@@ -461,7 +460,7 @@ docker service create \
 ```
 
 Vous devriez alors les voir dans le dashboard :
-<img src="https://cdn.discordapp.com/attachments/921010801568010280/1230467121335500811/Capture_decran_2024-04-18_a_12.36.54.png?ex=66336cce&is=6620f7ce&hm=86b2174fb514ec5cd5c20040264630d1e4702bacdb379b2d63dc78b7392b72e8&">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/1bac9bd6-2ea0-4522-8b8a-5c01295f26cd)
 
 Voici le docker compose après toutes les modifications :
 
