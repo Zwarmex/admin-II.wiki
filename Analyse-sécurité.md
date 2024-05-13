@@ -1,6 +1,6 @@
 # Schéma réseau
 
-<img src="https://media.discordapp.net/attachments/921010801568010280/1233312674910310441/Schema-reseau-admin-2_1.png?ex=662ca36f&is=662b51ef&hm=69091d7b6e94a77cfd89c4961afb769dffb752d05dacc19986845e594220c73f&=&format=webp&quality=lossless&width=1700&height=1138" alt="Schema réseau de notre entreprise">
+![image](https://github.com/Zwarmex/admin-II/assets/101929037/fc33cad4-7f2b-4081-8f2c-3f53ba94a5e5)
 
 ## Explication schéma
 
