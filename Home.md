@@ -13,6 +13,7 @@ Voici la table des matières :
 * [TP09 ‐ High Throughput on Woodytoys (Docker Stack)](https://github.com/Zwarmex/admin-II/wiki/TP09-%E2%80%90-High-Throughput-on-Woodytoys-(Docker-Stack))
 * [TP10 ‐ High Scalability on Woodytoys](https://github.com/Zwarmex/admin-II/wiki/TP10-%E2%80%90-High-Scalability-on-Woodytoys)
 * [Analyse de sécurité](https://github.com/Zwarmex/admin-II/wiki/Analyse-s%C3%A9curit%C3%A9)
+* [Troubleshooting DNS](https://github.com/Zwarmex/admin-II/wiki/Troubleshooting-DNS)
 
 
 ***
