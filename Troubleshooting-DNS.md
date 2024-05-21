@@ -15,4 +15,7 @@ Dans cette situation, le poste “Client-1” se plaint de ne plus pouvoir aller
 Sur la capture wireshark, on peut observer que sur la trace du ACK (DORA), on ne retrouve pas “l’option(6) : DOMAIN NAME SERVER”, ce qui signifie que le client ne peut pas communiqué avec le résolveur dns, et il ne peut donc pas accéder à internet.
 
 # Proposition de solution : 
+- Ajout de la ligne “option domain-name-servers 192.168.0.1” dans le dhcp.
 
+Donc la solution reste la même il faut donc rajouter “option domain-name-servers 192.168.0.1” dans le fichier de configuration (/etc/dhcp/dhcpd.conf) afin d’annoncer le résolveur aux postes clients vio le dhcp.
+![image](https://github.com/Zwarmex/admin-II/assets/92597536/bdae5fc0-7e73-4f2f-a23e-7cd3a74bf8e4)
